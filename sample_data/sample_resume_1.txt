@@ -1,0 +1,55 @@
+# Sample Resume 1 - Software Engineer
+
+John Smith
+Email: john.smith@email.com
+Phone: (555) 123-4567
+LinkedIn: linkedin.com/in/johnsmith
+
+PROFESSIONAL SUMMARY
+Experienced Software Engineer with 5+ years of expertise in Python, Java, and web development. Strong background in building scalable applications and working with modern frameworks. Passionate about machine learning and data science.
+
+TECHNICAL SKILLS
+- Programming Languages: Python, Java, JavaScript, SQL
+- Frameworks: Django, Flask, React, Node.js
+- Machine Learning: Scikit-learn, TensorFlow, PyTorch
+- Databases: MySQL, PostgreSQL, MongoDB
+- Tools: Git, Docker, Kubernetes, AWS
+- Other: Data Analysis, REST APIs, Agile/Scrum
+
+WORK EXPERIENCE
+
+Senior Software Engineer | Tech Solutions Inc. | 2020 - Present
+- Developed and maintained web applications using Python Django and React
+- Implemented machine learning models for predictive analytics
+- Reduced application load time by 40% through optimization
+- Collaborated with cross-functional teams in Agile environment
+- Mentored junior developers and conducted code reviews
+
+Software Developer | Digital Innovations | 2018 - 2020
+- Built RESTful APIs using Python Flask and Node.js
+- Designed and implemented database schemas for MySQL
+- Developed automated testing frameworks
+- Participated in daily standup meetings and sprint planning
+
+EDUCATION
+
+Bachelor of Science in Computer Science
+State University | 2014 - 2018
+GPA: 3.8/4.0
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect
+- Python for Data Science (Coursera)
+- Machine Learning Specialization (Stanford Online)
+
+PROJECTS
+
+Customer Churn Prediction System
+- Built ML model to predict customer churn with 87% accuracy
+- Used Python, Scikit-learn, and Pandas for data analysis
+- Deployed model using Flask API
+
+E-commerce Web Application
+- Developed full-stack application using Django and React
+- Implemented payment gateway integration
+- Managed PostgreSQL database with 100K+ records

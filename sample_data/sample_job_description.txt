@@ -1,0 +1,63 @@
+# Sample Job Description - Senior Python Developer
+
+Position: Senior Python Developer
+Company: Tech Innovations Inc.
+Location: Remote
+Type: Full-time
+
+JOB DESCRIPTION
+
+We are seeking an experienced Senior Python Developer to join our growing engineering team. The ideal candidate will have strong expertise in Python programming, web development, and machine learning.
+
+RESPONSIBILITIES
+- Design and develop scalable Python applications
+- Build and maintain RESTful APIs using Django or Flask
+- Implement machine learning models for production
+- Work with data science team on ML pipelines
+- Write clean, maintainable, and well-documented code
+- Conduct code reviews and mentor junior developers
+- Collaborate with cross-functional teams
+- Participate in Agile/Scrum ceremonies
+- Optimize application performance and scalability
+
+REQUIRED QUALIFICATIONS
+- 5+ years of professional Python development experience
+- Strong knowledge of Python frameworks (Django, Flask)
+- Experience with machine learning libraries (Scikit-learn, TensorFlow, PyTorch)
+- Proficiency in SQL databases (PostgreSQL, MySQL)
+- Understanding of RESTful API design
+- Experience with Git version control
+- Knowledge of data structures and algorithms
+- Bachelor's degree in Computer Science or related field
+
+PREFERRED QUALIFICATIONS
+- Experience with cloud platforms (AWS, Azure, GCP)
+- Knowledge of containerization (Docker, Kubernetes)
+- Familiarity with JavaScript and React
+- Experience with data analysis using Pandas and NumPy
+- Understanding of CI/CD pipelines
+- Contributions to open-source projects
+- Master's degree in Computer Science or Data Science
+
+TECHNICAL SKILLS
+- Python (expert level)
+- Django or Flask
+- Machine Learning
+- SQL and NoSQL databases
+- RESTful APIs
+- Git and GitHub
+- Unit testing and TDD
+- Agile methodologies
+
+WHAT WE OFFER
+- Competitive salary
+- Remote work flexibility
+- Health insurance
+- Professional development opportunities
+- Collaborative team environment
+- Latest tools and technologies
+- Work-life balance
+
+If you are passionate about Python development and machine learning, we would love to hear from you!
+
+Apply now with your resume and cover letter.

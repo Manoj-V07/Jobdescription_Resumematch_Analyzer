@@ -1,0 +1,56 @@
+# Sample Resume 2 - Data Scientist
+
+Sarah Johnson
+Email: sarah.johnson@email.com
+Phone: (555) 987-6543
+
+OBJECTIVE
+Data Scientist with 4 years of experience in statistical analysis, machine learning, and data visualization. Seeking to leverage expertise in Python and R to drive data-driven decision making.
+
+SKILLS
+- Programming: Python, R, SQL, MATLAB
+- Machine Learning: Regression, Classification, Clustering, Neural Networks
+- Libraries: Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+- Big Data: Hadoop, Spark
+- Visualization: Tableau, Power BI, Plotly
+- Statistics: Hypothesis Testing, A/B Testing, Time Series Analysis
+
+PROFESSIONAL EXPERIENCE
+
+Data Scientist | Analytics Corp | 2021 - Present
+- Developed predictive models for customer behavior analysis
+- Performed exploratory data analysis on large datasets (5M+ records)
+- Created interactive dashboards using Tableau
+- Improved model accuracy by 25% through feature engineering
+- Presented findings to stakeholders and executives
+
+Junior Data Analyst | Data Insights Ltd | 2019 - 2021
+- Conducted statistical analysis using Python and R
+- Cleaned and preprocessed data for analysis
+- Generated reports and visualizations for business intelligence
+- Collaborated with marketing team on A/B testing
+
+EDUCATION
+
+Master of Science in Data Science
+Tech University | 2017 - 2019
+
+Bachelor of Science in Statistics
+State College | 2013 - 2017
+
+CERTIFICATIONS
+- TensorFlow Developer Certificate
+- Data Science Professional Certificate (IBM)
+- SQL for Data Science
+
+PROJECTS
+
+Sentiment Analysis of Social Media
+- Analyzed 500K tweets using NLP techniques
+- Achieved 82% accuracy in sentiment classification
+- Built pipeline using Python, NLTK, and Scikit-learn
+
+Sales Forecasting Model
+- Created time series forecasting model using ARIMA
+- Reduced forecasting error by 30%
+- Technologies: Python, Pandas, Statsmodels

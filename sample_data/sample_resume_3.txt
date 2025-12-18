@@ -1,0 +1,56 @@
+# Sample Resume 3 - Web Developer
+
+Michael Chen
+Email: michael.chen@email.com
+Phone: (555) 456-7890
+
+SUMMARY
+Front-end Web Developer with 3 years of experience creating responsive and user-friendly web applications. Proficient in HTML, CSS, JavaScript, and modern frameworks.
+
+TECHNICAL EXPERTISE
+- Languages: HTML5, CSS3, JavaScript, TypeScript
+- Frameworks: React, Vue.js, Angular
+- Styling: Bootstrap, Tailwind CSS, SASS
+- Backend: Node.js, Express.js
+- Version Control: Git, GitHub
+- Tools: VS Code, npm, webpack
+- Design: Figma, Adobe XD
+
+WORK HISTORY
+
+Frontend Developer | WebTech Solutions | 2021 - Present
+- Designed and developed responsive web applications
+- Implemented React components and Redux state management
+- Optimized website performance and load times
+- Collaborated with UX/UI designers
+- Conducted cross-browser testing
+
+Web Developer Intern | Digital Agency | 2020 - 2021
+- Created landing pages and marketing websites
+- Maintained WordPress websites
+- Fixed bugs and implemented new features
+- Learned modern web development practices
+
+EDUCATION
+
+Bachelor of Science in Web Development
+Online University | 2018 - 2020
+
+ADDITIONAL SKILLS
+- Responsive Design
+- CSS Animations
+- RESTful APIs
+- SEO Optimization
+- Agile Methodology
+
+PORTFOLIO PROJECTS
+
+Personal Portfolio Website
+- Built using React and Tailwind CSS
+- Showcases projects with interactive animations
+- Mobile-first responsive design
+
+E-learning Platform
+- Full-stack web application
+- React frontend with Node.js backend
+- User authentication and course management
